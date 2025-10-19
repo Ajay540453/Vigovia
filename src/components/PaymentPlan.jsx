@@ -1,4 +1,6 @@
-const PaymentPlan = () => (
+import { CreditCard } from "lucide-react";
+
+export const PaymentPlan = () => (
   <div className="bg-white p-6 rounded-lg shadow-md border-l-4 border-purple-500">
     <div className="flex items-center gap-3 mb-4">
       <CreditCard className="w-6 h-6 text-purple-600" />
@@ -6,11 +8,11 @@ const PaymentPlan = () => (
     </div>
     <div className="space-y-2">
       <div className="flex justify-between pb-2 border-b">
-        <span className="text-gray-600">Flight (4 travelers)</span>
+        <span className="text-gray-600">Flight</span>
         <span className="font-semibold">$1,200</span>
       </div>
       <div className="flex justify-between pb-2 border-b">
-        <span className="text-gray-600">Hotel (4 nights)</span>
+        <span className="text-gray-600">Hotel</span>
         <span className="font-semibold">$2,400</span>
       </div>
       <div className="flex justify-between pb-2 border-b">

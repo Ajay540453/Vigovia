@@ -1,33 +1,47 @@
-import React from "react";
-import Container from "./Container";
+import { Activity } from "lucide-react";
 
-const ActivityTable = () => (
-  <Container>
-    <table className="w-full border-collapse border border-gray-300 text-left">
-      <thead>
-        <tr className="bg-purple-600 text-white">
-          <th className="px-3 py-2">City</th>
-          <th className="px-3 py-2">Activity</th>
-          <th className="px-3 py-2">Type</th>
-          <th className="px-3 py-2">Time Required</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td className="border px-3 py-2">Rio de Janeiro</td>
-          <td className="border px-3 py-2">Sydney Harbour Cruise & Taronga Zoo</td>
-          <td className="border px-3 py-2">Nature/Sightseeing</td>
-          <td className="border px-3 py-2">2-3 Hours</td>
-        </tr>
-        <tr className="bg-gray-50">
-          <td className="border px-3 py-2">Rio de Janeiro</td>
-          <td className="border px-3 py-2">Sydney Harbour Cruise & Taronga Zoo</td>
-          <td className="border px-3 py-2">Airlines Standard</td>
-          <td className="border px-3 py-2">2-3 Hours</td>
-        </tr>
-      </tbody>
-    </table>
-  </Container>
+export const ActivityTable = () => (
+  <div className="bg-white p-6 rounded-lg shadow-md border-l-4 border-orange-500">
+    <div className="flex items-center gap-3 mb-4">
+      <Activity className="w-6 h-6 text-orange-600" />
+      <h3 className="text-2xl font-bold text-gray-800">Activities</h3>
+    </div>
+    <div className="overflow-x-auto">
+      <table className="w-full text-sm">
+        <thead>
+          <tr className="border-b-2 border-gray-300">
+            <th className="text-left py-2 px-2 font-semibold">Activity</th>
+            <th className="text-left py-2 px-2 font-semibold">Date</th>
+            <th className="text-left py-2 px-2 font-semibold">Time</th>
+            <th className="text-left py-2 px-2 font-semibold">Cost</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr className="border-b">
+            <td className="py-2 px-2">Gardens by the Bay</td>
+            <td className="py-2 px-2">02/11/2025</td>
+            <td className="py-2 px-2">4:00 PM</td>
+            <td className="py-2 px-2">$60</td>
+          </tr>
+          <tr className="border-b">
+            <td className="py-2 px-2">Singapore Zoo</td>
+            <td className="py-2 px-2">03/11/2025</td>
+            <td className="py-2 px-2">9:00 AM</td>
+            <td className="py-2 px-2">$45</td>
+          </tr>
+          <tr className="border-b">
+            <td className="py-2 px-2">Sentosa Island</td>
+            <td className="py-2 px-2">04/11/2025</td>
+            <td className="py-2 px-2">10:00 AM</td>
+            <td className="py-2 px-2">$55</td>
+          </tr>
+          <tr>
+            <td className="py-2 px-2 font-semibold">Total</td>
+            <td colSpan="2" className="py-2 px-2"></td>
+            <td className="py-2 px-2 font-semibold">$160</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
 );
-
-export default ActivityTable;
