@@ -1,0 +1,80 @@
+/* index.css — Tailwind + Custom Global Styles */
+
+/* Tailwind Directives */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌿 Global layout */
+body {
+  @apply bg-gray-50 font-sans text-gray-800 min-h-screen flex flex-col;
+}
+
+/* 🏷️ Typography */
+h1 {
+  @apply text-3xl font-bold mb-4 text-center;
+}
+
+h2 {
+  @apply text-2xl font-semibold mb-2;
+}
+
+p {
+  @apply text-gray-700 leading-relaxed mb-2;
+}
+
+/* 🎨 Buttons */
+button {
+  @apply bg-blue-600 text-white px-6 py-2 rounded-lg font-medium hover:bg-blue-700 active:bg-blue-800 transition-colors;
+}
+
+/* 📦 Input fields */
+input,
+textarea,
+select {
+  @apply w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-500 mb-3;
+}
+
+/* 🔲 Sections / Cards */
+.section {
+  @apply bg-white shadow-md rounded-xl p-6 mb-6 w-full max-w-4xl mx-auto;
+}
+
+/* 🗂 Tables */
+.table {
+  @apply w-full border-collapse border border-gray-300 text-sm text-gray-700 mb-6;
+}
+
+.table th {
+  @apply bg-gray-100 font-semibold text-left px-3 py-2 border border-gray-300;
+}
+
+.table td {
+  @apply px-3 py-2 border border-gray-300;
+}
+
+/* 📝 Footer */
+footer {
+  @apply bg-white py-6 mt-auto border-t border-gray-200 w-full;
+}
+
+footer p {
+  @apply text-gray-700 text-sm;
+}
+
+footer img {
+  @apply h-12;
+}
+
+/* 📐 Utility for spacing */
+.mt-6 { @apply mt-6; }
+.mb-6 { @apply mb-6; }
+.p-6 { @apply p-6; }
+
+/* Responsive adjustments */
+@media (min-width: 640px) {
+  h1 { @apply text-4xl; }
+  h2 { @apply text-3xl; }
+  .section { @apply p-8; }
+  button { @apply px-8 py-3; }
+}
